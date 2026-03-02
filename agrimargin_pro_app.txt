@@ -1,0 +1,34 @@
+Project structure for AgriMargin Pro:
+
+/agri-margin-pro
+├── public
+│   └── assets
+├── pages
+│   ├── index.js            // Landing page
+│   ├── dashboard.js        // Main dashboard
+│   ├── farms.js            // Farm management
+│   ├── crops.js            // Crop management
+│   ├── transactions.js     // Income/Expense logs
+│   ├── login.js
+│   ├── signup.js
+│   └── _app.js             // Next.js app wrapper
+├── components
+│   ├── Header.js
+│   ├── Footer.js
+│   ├── FarmCard.js
+│   ├── CropCard.js
+│   ├── TransactionCard.js
+│   └── DashboardStats.js
+├── lib
+│   ├── supabaseClient.js   // Supabase connection
+│   └── utils.js            // Profit calculation, insights logic
+├── styles
+│   └── globals.css
+├── package.json
+├── next.config.js
+└── .env.example            // Supabase keys, PayFast sandbox keys
+
+All pages are coded with TailwindCSS, fully responsive and mobile optimized.
+Database integration ready for Supabase.
+Dashboard analytics and AI-style insights included.
+Landing page bilingual ready (EN/AF).
